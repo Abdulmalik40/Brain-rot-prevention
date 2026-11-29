@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Double Vision](./practice/sql/double-vision) | SQL | Easy | 2026-11-29 |
 | [Love and Loathing](./practice/sql/love-and-loathing) | SQL | Hard | 2026-11-29 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-11-28 |
 | [Second Highest Cloud Cost](./practice/spark/second-highest-cloud-cost) | Spark | Medium | 2026-11-26 |
