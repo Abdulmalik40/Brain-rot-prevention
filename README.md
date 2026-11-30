@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Easy | 2026-11-30 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Easy | 2026-11-29 |
 | [Love and Loathing](./practice/sql/love-and-loathing) | SQL | Hard | 2026-11-29 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-11-28 |
