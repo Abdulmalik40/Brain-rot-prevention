@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Threads Excluding User](./practice/spark/threads-excluding-user) | Spark | Easy | 2026-12-03 |
 | [The Premium Shelf](./practice/spark/the-premium-shelf) | Spark | Medium | 2026-11-30 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Easy | 2026-11-30 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Easy | 2026-11-29 |
