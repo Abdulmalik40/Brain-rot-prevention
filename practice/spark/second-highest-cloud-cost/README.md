@@ -2,7 +2,7 @@
 
 *The second biggest bill on record.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/second_highest_cloud_cost)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/second_highest_cloud_cost)
 
 ## How it went
 

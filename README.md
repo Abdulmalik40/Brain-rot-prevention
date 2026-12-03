@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [Double Vision](./practice/sql/double-vision) | SQL | Easy | 2026-11-29 |
 | [Love and Loathing](./practice/sql/love-and-loathing) | SQL | Hard | 2026-11-29 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-11-28 |
-| [Second Highest Cloud Cost](./practice/spark/second-highest-cloud-cost) | Spark | Medium | 2026-11-26 |
+| [Second Highest Cloud Cost](./practice/spark/second-highest-cloud-cost) | Spark | Easy | 2026-11-26 |
 | [Busy Authors](./practice/spark/busy-authors) | Spark | Medium | 2026-11-25 |
 | [The Merit Circle](./practice/spark/the-merit-circle) | Spark | Medium | 2026-11-24 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-11-24 |
