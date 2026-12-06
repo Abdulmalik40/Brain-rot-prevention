@@ -1,0 +1,5 @@
+SELECT DISTINCT(amount)  AS amount
+FROM cloud_costs
+WHERE amount IS NOT NULL
+ORDER BY amount 
+FETCH FIRST 3 ROWS ONLY
