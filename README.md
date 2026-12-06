@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Medium | 2026-12-05 |
+| [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Hard | 2026-12-05 |
 | [Unclicked Searches by Campaign](./practice/spark/unclicked-searches-by-campaign) | Spark | Medium | 2026-12-04 |
 | [Two-Way Street](./practice/spark/two-way-street) | Spark | Medium | 2026-12-04 |
 | [Threads Excluding User](./practice/spark/threads-excluding-user) | Spark | Easy | 2026-12-03 |
