@@ -2,7 +2,7 @@
 
 *10 seats at the bottom, and the ratings decide who sits.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_merit_circle)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_merit_circle)
 
 ## How it went
 
