@@ -2,7 +2,7 @@
 
 *Somewhere after the third visit, a habit quietly forms. Find the ones who crossed over.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/past_the_threshold)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/past_the_threshold)
 
 ## How it went
 
