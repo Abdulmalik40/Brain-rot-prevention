@@ -2,7 +2,7 @@
 
 *Only the extremes make the list.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_loudest_signals)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_loudest_signals)
 
 ## How it went
 
