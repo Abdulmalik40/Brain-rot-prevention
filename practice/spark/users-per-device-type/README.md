@@ -2,7 +2,7 @@
 
 *Users per device. The split.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/users_per_device_type)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/users_per_device_type)
 
 ## How it went
 

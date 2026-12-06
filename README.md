@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [Every Voice That Answered](./practice/sql/every-voice-that-answered) | SQL | Medium | 2026-11-21 |
 | [Full Funnel](./practice/spark/full-funnel) | Spark | Hard | 2026-11-20 |
 | [Daily Cross-Platform Users](./practice/spark/daily-cross-platform-users) | Spark | Easy | 2026-11-20 |
-| [Users Per Device Type](./practice/spark/users-per-device-type) | Spark | Easy | 2026-11-19 |
+| [Users Per Device Type](./practice/spark/users-per-device-type) | Spark | Medium | 2026-11-19 |
 | [Distinct Product Categories](./practice/spark/distinct-product-categories) | Spark | Easy | 2026-11-19 |
 | [Days with More Edited Than Unedited Messages](./practice/spark/days-with-more-edited-than-unedited-messages) | Spark | Medium | 2026-11-19 |
 | [Reviewer Performance Metrics](./practice/spark/reviewer-performance-metrics) | Spark | Medium | 2026-11-19 |
