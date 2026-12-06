@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-11-21 |
 | [Content Type Distribution](./practice/spark/content-type-distribution) | Spark | Easy | 2026-11-21 |
 | [Every Voice That Answered](./practice/spark/every-voice-that-answered) | Spark | Medium | 2026-11-21 |
-| [Every Voice That Answered](./practice/sql/every-voice-that-answered) | SQL | Medium | 2026-11-21 |
+| [Every Voice That Answered](./practice/sql/every-voice-that-answered) | SQL | Hard | 2026-11-21 |
 | [Full Funnel](./practice/spark/full-funnel) | Spark | Medium | 2026-11-20 |
 | [Daily Cross-Platform Users](./practice/spark/daily-cross-platform-users) | Spark | Medium | 2026-11-20 |
 | [Users Per Device Type](./practice/spark/users-per-device-type) | Spark | Medium | 2026-11-19 |
