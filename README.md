@@ -47,7 +47,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [Unique Searchers](./practice/spark/unique-searchers) | Spark | Easy | 2026-11-02 |
 | [All Infra Regions](./practice/spark/all-infra-regions) | Spark | Easy | 2026-10-31 |
 | [Where Users Linger](./practice/spark/where-users-linger) | Spark | Easy | 2026-10-29 |
-| [Where Users Linger](./practice/sql/where-users-linger) | SQL | Easy | 2026-10-29 |
+| [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-10-29 |
 | [Cheapest Cost Per Region](./practice/spark/cheapest-cost-per-region) | Spark | Easy | 2026-10-29 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-10-29 |
 | [Feature Flag Engagement Impact](./practice/spark/feature-flag-engagement-impact) | Spark | Hard | 2026-10-22 |
