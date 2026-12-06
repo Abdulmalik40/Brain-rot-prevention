@@ -2,7 +2,7 @@
 
 *Search. Browse. Buy. Only a few do all three.*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/full_funnel)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/full_funnel)
 
 ## How it went
 
