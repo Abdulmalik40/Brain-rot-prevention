@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [Distinct Product Categories](./practice/spark/distinct-product-categories) | Spark | Easy | 2026-11-19 |
 | [Days with More Edited Than Unedited Messages](./practice/spark/days-with-more-edited-than-unedited-messages) | Spark | Medium | 2026-11-19 |
 | [Reviewer Performance Metrics](./practice/spark/reviewer-performance-metrics) | Spark | Medium | 2026-11-19 |
-| [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Medium | 2026-11-18 |
+| [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Easy | 2026-11-18 |
 | [Daily Session and User Counts](./practice/spark/daily-session-and-user-counts) | Spark | Easy | 2026-11-18 |
 | [Past the Threshold](./practice/spark/past-the-threshold) | Spark | Easy | 2026-11-17 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-11-17 |
