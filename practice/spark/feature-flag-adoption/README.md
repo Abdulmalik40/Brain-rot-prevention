@@ -2,7 +2,7 @@
 
 *How widely adopted are the flags?*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/feature_flag_adoption)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/feature_flag_adoption)
 
 ## How it went
 
