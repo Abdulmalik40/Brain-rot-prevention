@@ -2,7 +2,7 @@
 
 *Old data. Still matters.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_legacy_hunt)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_legacy_hunt)
 
 ## How it went
 
