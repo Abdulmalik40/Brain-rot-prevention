@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Behavioral Range](./practice/spark/behavioral-range) | Spark | Medium | 2026-12-07 |
 | [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-12-06 |
 | [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Hard | 2026-12-05 |
 | [Unclicked Searches by Campaign](./practice/spark/unclicked-searches-by-campaign) | Spark | Medium | 2026-12-04 |
