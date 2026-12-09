@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Users Who Clicked Ads](./practice/sql/users-who-clicked-ads) | SQL | Medium | 2026-12-09 |
 | [Service Budget per Head](./practice/spark/service-budget-per-head) | Spark | Hard | 2026-12-09 |
 | [Behavioral Range](./practice/spark/behavioral-range) | Spark | Medium | 2026-12-07 |
 | [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-12-06 |
