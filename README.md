@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [The Honor Roll](./practice/spark/the-honor-roll) | Spark | Hard | 2026-11-25 |
 | [The Merit Circle](./practice/spark/the-merit-circle) | Spark | Easy | 2026-11-24 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-11-24 |
-| [Weekly Build Status Report](./practice/spark/weekly-build-status-report) | Spark | Hard | 2026-11-23 |
+| [A Week of Endings](./practice/spark/a-week-of-endings) | Spark | Hard | 2026-11-23 |
 | [Feature Flag Adoption](./practice/spark/feature-flag-adoption) | Spark | Easy | 2026-11-23 |
 | [The Legacy Hunt](./practice/spark/the-legacy-hunt) | Spark | Medium | 2026-11-22 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-11-22 |
