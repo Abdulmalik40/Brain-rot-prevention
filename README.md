@@ -53,7 +53,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [All Infra Regions](./practice/spark/all-infra-regions) | Spark | Easy | 2026-10-31 |
 | [Where Users Linger](./practice/spark/where-users-linger) | Spark | Hard | 2026-10-29 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-10-29 |
-| [Cheapest Cost Per Region](./practice/spark/cheapest-cost-per-region) | Spark | Easy | 2026-10-29 |
+| [A Low Bar](./practice/spark/a-low-bar) | Spark | Easy | 2026-10-29 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-10-29 |
 | [The Opening Crowd](./practice/spark/the-opening-crowd) | Spark | Hard | 2026-10-22 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-20 |
