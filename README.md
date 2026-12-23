@@ -40,7 +40,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [Screen Presence](./practice/spark/screen-presence) | Spark | Medium | 2026-11-19 |
 | [Making the Menu](./practice/spark/making-the-menu) | Spark | Easy | 2026-11-19 |
 | [Second Thoughts](./practice/spark/second-thoughts) | Spark | Medium | 2026-11-19 |
-| [Reviewer Performance Metrics](./practice/spark/reviewer-performance-metrics) | Spark | Medium | 2026-11-19 |
+| [Looks Good to Me](./practice/spark/looks-good-to-me) | Spark | Medium | 2026-11-19 |
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-11-18 |
 | [Crowd Size](./practice/spark/crowd-size) | Spark | Easy | 2026-11-18 |
 | [Past the Threshold](./practice/spark/past-the-threshold) | Spark | Easy | 2026-11-17 |
