@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [The Loudest Signals](./practice/spark/the-loudest-signals) | Spark | Medium | 2026-11-22 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-11-21 |
 | [The Balanced Calendar](./practice/spark/the-balanced-calendar) | Spark | Easy | 2026-11-21 |
-| [Every Voice That Answered](./practice/spark/every-voice-that-answered) | Spark | Hard | 2026-11-21 |
+| [Everyone Who Answered](./practice/spark/everyone-who-answered) | Spark | Hard | 2026-11-21 |
 | [Everyone Who Answered](./practice/sql/everyone-who-answered) | SQL | Hard | 2026-11-21 |
 | [Full Funnel](./practice/spark/full-funnel) | Spark | Medium | 2026-11-20 |
 | [The Big Screen Crowd](./practice/spark/the-big-screen-crowd) | Spark | Medium | 2026-11-20 |
