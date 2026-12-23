@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [Daily Cross-Platform Users](./practice/spark/daily-cross-platform-users) | Spark | Medium | 2026-11-20 |
 | [Users Per Device Type](./practice/spark/users-per-device-type) | Spark | Medium | 2026-11-19 |
 | [Making the Menu](./practice/spark/making-the-menu) | Spark | Easy | 2026-11-19 |
-| [Days with More Edited Than Unedited Messages](./practice/spark/days-with-more-edited-than-unedited-messages) | Spark | Medium | 2026-11-19 |
+| [Second Thoughts](./practice/spark/second-thoughts) | Spark | Medium | 2026-11-19 |
 | [Reviewer Performance Metrics](./practice/spark/reviewer-performance-metrics) | Spark | Medium | 2026-11-19 |
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-11-18 |
 | [Crowd Size](./practice/spark/crowd-size) | Spark | Easy | 2026-11-18 |
