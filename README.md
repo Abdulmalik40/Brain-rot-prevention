@@ -56,7 +56,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [Cheapest Cost Per Region](./practice/spark/cheapest-cost-per-region) | Spark | Easy | 2026-10-29 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-10-29 |
 | [Feature Flag Engagement Impact](./practice/spark/feature-flag-engagement-impact) | Spark | Hard | 2026-10-22 |
-| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-10-20 |
+| [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-20 |
 
 <!-- datadriven:index:end -->
 
