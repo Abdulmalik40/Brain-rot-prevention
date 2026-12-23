@@ -48,7 +48,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [Average Review Comments by Author](./practice/spark/average-review-comments-by-author) | Spark | Medium | 2026-11-16 |
 | [In Good Standing](./practice/spark/in-good-standing) | Spark | Medium | 2026-11-12 |
 | [The Longest Take](./practice/spark/the-longest-take) | Spark | Hard | 2026-11-04 |
-| [Health Checks per Service](./practice/spark/health-checks-per-service) | Spark | Easy | 2026-11-03 |
+| [House Calls](./practice/spark/house-calls) | Spark | Easy | 2026-11-03 |
 | [Unique Searchers](./practice/spark/unique-searchers) | Spark | Easy | 2026-11-02 |
 | [Rehearsal for Disaster](./practice/spark/rehearsal-for-disaster) | Spark | Easy | 2026-10-31 |
 | [Where Users Linger](./practice/spark/where-users-linger) | Spark | Hard | 2026-10-29 |
