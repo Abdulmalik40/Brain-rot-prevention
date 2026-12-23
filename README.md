@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [The Legacy Hunt](./practice/spark/the-legacy-hunt) | Spark | Medium | 2026-11-22 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-11-22 |
 | [The Loudest Signals](./practice/spark/the-loudest-signals) | Spark | Medium | 2026-11-22 |
-| [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-11-21 |
+| [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-11-21 |
 | [The Balanced Calendar](./practice/spark/the-balanced-calendar) | Spark | Easy | 2026-11-21 |
 | [Every Voice That Answered](./practice/spark/every-voice-that-answered) | Spark | Hard | 2026-11-21 |
 | [Every Voice That Answered](./practice/sql/every-voice-that-answered) | SQL | Hard | 2026-11-21 |
