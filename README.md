@@ -55,7 +55,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-10-29 |
 | [Cheapest Cost Per Region](./practice/spark/cheapest-cost-per-region) | Spark | Easy | 2026-10-29 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-10-29 |
-| [Feature Flag Engagement Impact](./practice/spark/feature-flag-engagement-impact) | Spark | Hard | 2026-10-22 |
+| [The Opening Crowd](./practice/spark/the-opening-crowd) | Spark | Hard | 2026-10-22 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-20 |
 
 <!-- datadriven:index:end -->
