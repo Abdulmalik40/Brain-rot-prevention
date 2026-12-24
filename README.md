@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Users Who Clicked Ads](./practice/spark/users-who-clicked-ads) | Spark | Medium | 2026-12-09 |
+| [Still Thinking of You](./practice/spark/still-thinking-of-you) | Spark | Medium | 2026-12-09 |
 | [Still Thinking of You](./practice/sql/still-thinking-of-you) | SQL | Medium | 2026-12-09 |
 | [Stretched Thin](./practice/spark/stretched-thin) | Spark | Hard | 2026-12-09 |
 | [Behavioral Range](./practice/spark/behavioral-range) | Spark | Medium | 2026-12-07 |

@@ -1,8 +1,8 @@
-# Users Who Clicked Ads
+# Still Thinking of You
 
-*Ad clickers and their account details.*
+*The ad you clicked misses you*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/users_who_clicked_ads)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/still_thinking_of_you)
 
 ## How it went
 
