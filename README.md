@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [The Merit Circle](./practice/spark/the-merit-circle) | Spark | Easy | 2026-11-24 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-11-24 |
 | [A Week of Endings](./practice/spark/a-week-of-endings) | Spark | Hard | 2026-11-23 |
-| [Feature Flag Adoption](./practice/spark/feature-flag-adoption) | Spark | Easy | 2026-11-23 |
+| [Both On and Off](./practice/spark/both-on-and-off) | Spark | Easy | 2026-11-23 |
 | [The Legacy Hunt](./practice/spark/the-legacy-hunt) | Spark | Medium | 2026-11-22 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-11-22 |
 | [The Loudest Signals](./practice/spark/the-loudest-signals) | Spark | Medium | 2026-11-22 |
