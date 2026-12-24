@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Medium | 2026-12-05 |
 | [Unclicked Searches by Campaign](./practice/spark/unclicked-searches-by-campaign) | Spark | Medium | 2026-12-04 |
 | [Two-Way Street](./practice/spark/two-way-street) | Spark | Medium | 2026-12-04 |
-| [Threads Excluding User](./practice/spark/threads-excluding-user) | Spark | Easy | 2026-12-03 |
+| [Somebody Wrote Back](./practice/spark/somebody-wrote-back) | Spark | Easy | 2026-12-03 |
 | [The Premium Shelf](./practice/spark/the-premium-shelf) | Spark | Hard | 2026-11-30 |
 | [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-11-30 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-11-29 |

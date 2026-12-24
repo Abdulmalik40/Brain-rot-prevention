@@ -1,8 +1,8 @@
-# Threads Excluding User
+# Somebody Wrote Back
 
-*Every thread they're not part of.*
+*Posting all day isn't a conversation*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/threads_excluding_user)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/somebody_wrote_back)
 
 ## How it went
 
