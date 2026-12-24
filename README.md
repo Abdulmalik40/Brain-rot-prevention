@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [Behavioral Range](./practice/spark/behavioral-range) | Spark | Medium | 2026-12-07 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-12-06 |
 | [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Medium | 2026-12-05 |
-| [Unclicked Searches by Campaign](./practice/spark/unclicked-searches-by-campaign) | Spark | Medium | 2026-12-04 |
+| [Captive Audience](./practice/spark/captive-audience) | Spark | Medium | 2026-12-04 |
 | [Two-Way Street](./practice/spark/two-way-street) | Spark | Medium | 2026-12-04 |
 | [Somebody Wrote Back](./practice/spark/somebody-wrote-back) | Spark | Easy | 2026-12-03 |
 | [The Premium Shelf](./practice/spark/the-premium-shelf) | Spark | Hard | 2026-11-30 |
