@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mk10), committed here as i
 | [Crowd Size](./practice/spark/crowd-size) | Spark | Easy | 2026-11-18 |
 | [Past the Threshold](./practice/spark/past-the-threshold) | Spark | Easy | 2026-11-17 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-11-17 |
-| [Average Review Comments by Author](./practice/spark/average-review-comments-by-author) | Spark | Medium | 2026-11-16 |
+| [Everyone's a Critic](./practice/spark/everyone-s-a-critic) | Spark | Medium | 2026-11-16 |
 | [In Good Standing](./practice/spark/in-good-standing) | Spark | Medium | 2026-11-12 |
 | [The Longest Take](./practice/spark/the-longest-take) | Spark | Hard | 2026-11-04 |
 | [House Calls](./practice/spark/house-calls) | Spark | Easy | 2026-11-03 |
